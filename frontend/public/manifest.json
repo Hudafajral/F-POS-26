@@ -1,0 +1,20 @@
+{
+  "short_name": "F-POS26",
+  "name": "F-POS26 - Sistem Kasir & Manajemen Toko",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0b1329",
+  "theme_color": "#0b1329",
+  "display": "standalone"
+}

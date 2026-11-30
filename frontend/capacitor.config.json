@@ -1,0 +1,12 @@
+{
+  "appId": "com.tokorina.pos",
+  "appName": "F-POS26",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "allowNavigation": ["*"]
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
